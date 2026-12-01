@@ -8,6 +8,9 @@ edition = "2024"
 license = "MIT"
 authors = ["ringsaturn <ringsaturn.me@gmail.com>"]
 description = "ReverseJP is a Rust library for reverse geocoding in Japan."
-homepage = "https://github.com/ringsaturn/reversejp"
 repository = "https://github.com/ringsaturn/reversejp"
 readme = "README.md"
+
+[profile.release.package.reversejp-wasm]
+# Tell `rustc` to optimize for small code size.
+opt-level = "s"
